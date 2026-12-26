@@ -1,0 +1,2 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=5&from=2026-12-01&to=2026-12-24,Nepal Rastra Bank foreign exchange rates,www.nrb.org.np,www.nrb.org.np,NP,Government & Open Data,,json,no-key|json,2026-12-25
